@@ -29,7 +29,31 @@ The idea of designing cupcake characters and moving them interests me. Future pl
 The game is similar to whac-a-mole, except that instead of moles, we hit cupcakes with lollypop sticks. Once we hit a target, the gauge rises and we clear it. If we are ready, we can move on to the next step.
 
 ## High Concept
+An app that can be easily enjoyed during limited breaks from study or work etc. Pop and cute cupcake characters make people even more excited.
+
 ## Unique Selling Points
+In a short period of time, anyone can enjoy it
+Fun and cute characters and designs will make them feel at ease
+No prior knowledge of games or computers is required
+Audiences can train reflexes
+
+### Short list of some of your favourite features from this title
+* In the hole, a cupcake appears.
+* Color choices are available for lollipops.
+* A player can use lolly pops to hit cute cupcakes and earn them.
+* The gauge increases as the player earns them.
+* There will be new cupcake characters appearing as players progress through the stages.
+* Any motion can be used to create sound effects.
+* Music should be set as a background.
+
+
+### Short list of your target audience
+Mobile phone and tablet user
+Limited skill of game and mobile phone or tablet
+Sweets and cute character lover
+Children
+
+
 ## Project Parameters
 ## Gameplay Overview
 ## Core Functionality / Mechanisms
