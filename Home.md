@@ -2,9 +2,7 @@
 Naomi Murachi DSD2307 #270256822
 ## Executive Summary
 ### What does the application do?
-
 This application is based on the game of whac-a-mole. The mole is an unsuitable target, so I would like it to feel as if I am receiving some cupcakes. Therefore, this application is titled "Whac-a-cupcakes". Cupcakes are popular among many people due to their sweetness and cuteness. It is my goal to design various cupcakes that will make people happy.
-
 
 ### Is there a story?
 These cupcakes were born from a cupcake making machine. 
@@ -13,22 +11,18 @@ These cupcakes were born from a cupcake making machine.
 It was inspired by a childhood experience in an arcade. Whack-a-mole is not a game appropriate for the modern age, therefore I wanted to play it as if I were hitting cupcakes and receiving them in return.
 
 ### Does it aim to solve any problems?
-
 Simply hit the cupcakes with a lollypop. In the beginning, the cupcakes appear slowly, but as the score increases, the cupcakes appear faster.
 
 ### Does it look at difficult subjects? 
-
 The characters change and appear faster as the audience progresses, so that the game does not become monotonous.
 
 ### What’s good about it? 
 As well as training their reflexes, the audience can enjoy playing with the cute characters.
 
-**Why is this project the one you decided to do?
-
+### Why is this project the one you decided to do?
 During break times, students and workers would benefit from a simple game. A high level of computer or game knowledge is not required for the audience to play the games.
 
 ### Is it something of special interest to you?
-
 The idea of designing cupcake characters and moving them interests me. Future plans include displaying it on the AR screen.
 
 ## Mission Statement
