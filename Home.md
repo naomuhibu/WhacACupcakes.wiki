@@ -54,11 +54,11 @@ Audiences can train reflexes
 
 ## Project Parameters
 ### Constraints
-Project duration: 
+#### Project duration: 
 21.8.2023 – 10.08.2023 ( 20 days ) Alpha due: 10.09.2023
-Game Engine: 
+#### Game Engine: 
 Unity
-Target Platforms: 
+#### Target Platforms: 
 
 Require more than iOS 12 
 RAM: 2GB
@@ -70,17 +70,19 @@ RAM:2GB
 CPU: Octa-core
 GPU: IMG8322,IMG PowerVR GE8320
 
-Primary Programming Language: 
+#### Primary Programming Language: 
 C#
-Team Size: 
+#### Team Size: 
 4 (game programmer, game artist, game design, QA tester) 
  
-Project Methodology: 
+#### Project Methodology: 
 Kanban
 
-Framework: Unity
+#### Framework: Unity
 
-Budget: $2000
+#### Budget: 
+$2000
+
 ## Gameplay Overview
 ## Core Functionality / Mechanisms
 ## UI
