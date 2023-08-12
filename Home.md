@@ -1,12 +1,12 @@
 # Welcome to the Whac-a-cupcakes wiki!
 Naomi Murachi DSD2307 #270256822
 ## Executive Summary
-**What does the application do?**
+### **What does the application do?**
 
 This application is based on the game of whac-a-mole. The mole is an unsuitable target, so I would like it to feel as if I am receiving some cupcakes. Therefore, this application is titled "Whac-a-cupcakes". Cupcakes are popular among many people due to their sweetness and cuteness. It is my goal to design various cupcakes that will make people happy.
 
-**Is there a story?**
 
+### **Is there a story?**
 These cupcakes were born from a cupcake making machine. 
 
 **Is it based on any ideas or in reference to anything? **
