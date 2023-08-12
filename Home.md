@@ -88,13 +88,13 @@ $2000
 List of software, frameworks, tools and services used 
 
 #### Target Audience:
-* Mobile phone user who has break
+##### Mobile phone user who has break
 People who enjoy mobile phone games casually and who are studying or working are the target audience. This is a casual game that can be enjoyed between breaks.
-* Language skills in English or Japanese
+##### Language skills in English or Japanese
 It is not necessary, but some parts can be explained in language.
-* Cute character lovers
+##### Cute character lovers
 People can be soothed and uplifted by a cute character.
-* Low skill level in the use of games and mobile phones
+##### Low skill level in the use of games and mobile phones
 The game is simple and easy to play. Mobile phone and game literacy are not required for most people. The target audience may also include children.
 
 ## Gameplay Overview
