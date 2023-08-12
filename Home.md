@@ -26,6 +26,7 @@ During break times, students and workers would benefit from a simple game. A hig
 The idea of designing cupcake characters and moving them interests me. Future plans include displaying it on the AR screen.
 
 ## Mission Statement
+The game is similar to whac-a-mole, except that instead of moles, we hit cupcakes with lollypop sticks. Once we hit a target, the gauge rises and we clear it. If we are ready, we can move on to the next step.
 
 ## High Concept
 ## Unique Selling Points
