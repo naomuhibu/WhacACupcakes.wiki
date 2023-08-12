@@ -85,7 +85,9 @@ Unity
 $2000
 
 #### Software Supported:
-List of software, frameworks, tools and services used 
+Unity
+Blender
+Visual Studio
 
 #### Target Audience:
 ##### Mobile phone user who has break
