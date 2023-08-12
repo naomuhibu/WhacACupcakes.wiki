@@ -46,15 +46,41 @@ Audiences can train reflexes
 * Any motion can be used to create sound effects.
 * Music should be set as a background.
 
-
 ### Short list of your target audience
-Mobile phone and tablet user
-Limited skill of game and mobile phone or tablet
-Sweets and cute character lover
-Children
-
+* Mobile phone and tablet user
+* Limited skill of game and mobile phone or tablet
+* Sweets and cute character lover
+* Children
 
 ## Project Parameters
+### Constraints
+Project duration: 
+21.8.2023 – 10.08.2023 ( 20 days ) Alpha due: 10.09.2023
+Game Engine: 
+Unity
+Target Platforms: 
+
+Require more than iOS 12 
+RAM: 2GB
+CPU: A10 Fusion chip(4core)
+GPU: A10 Fusion chip(6core)
+	
+Require more than Android 10 
+RAM:2GB
+CPU: Octa-core
+GPU: IMG8322,IMG PowerVR GE8320
+
+Primary Programming Language: 
+C#
+Team Size: 
+4 (game programmer, game artist, game design, QA tester) 
+ 
+Project Methodology: 
+Kanban
+
+Framework: Unity
+
+Budget: $2000
 ## Gameplay Overview
 ## Core Functionality / Mechanisms
 ## UI
