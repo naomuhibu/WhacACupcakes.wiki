@@ -101,5 +101,16 @@ The game is simple and easy to play. Mobile phone and game literacy are not requ
 
 ## Gameplay Overview
 
-## Core Functionality / Mechanisms
+### Core Functionality / Mechanisms
+#### Appearance and disappearance of cupcakes: 
+The game screen has multiple holes through which cupcakes pop out randomly. Cupcakes appear regularly, and when a certain amount of time passes, the player hits, or other conditions are met, the cupcakes disappear into the hole.
+#### Reaction Speed: 
+It is essential for players to have quick reflexes and precise timing in order to hit cupcakes. As soon as the cupcake appears, the player must hit it before it disappears.
+#### Scoring system: 
+The performance of the players is evaluated by a scoring system. The points are added for each whac-a-cupcakes, and bonus points may be awarded if certain conditions are met.
+#### Increasing difficulty:
+There will be an increase in difficulty as the game progresses in terms of frequency, speed, and timing of cupcakes. By doing so, the player will gradually be able to challenge themselves, and there will be elements that will keep the player entertained throughout the process.
+#### Real-time feedback: 
+When a player hits a cupcake, they receive visual and auditory feedback, including sound and animation. As a result, players are able to react instantly to their actions, increasing the level of immersion.
+
 ## UI
