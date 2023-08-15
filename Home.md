@@ -114,17 +114,17 @@ There will be an increase in difficulty as the game progresses in terms of frequ
 When a player hits a cupcake, they receive visual and auditory feedback, including sound and animation. As a result, players are able to react instantly to their actions, increasing the level of immersion.
 
 ## UI
-###Simple and straightforward
+#### Simple and straightforward
 The audience will be able to understand the game's information and operation intuitively, without spending time trying to understand it. The players are immersed in this game without interruption.
-###Appearance
+#### Appearance
 There are bright and vibrant color palettes, cute character designs, and animations in this game that make it look fun. Having a simple background design is a good way to cooperate.
-Timer and scoreboard visibility
+#### Timer and scoreboard visibility
 The player's progress should be displayed clearly and prominently on the screen so that it can't be missed.
-###Feedback in real time
+#### Feedback in real time
 A real-time feedback system, such as sounds and animations in response to hitting cupcakes, makes the game more engaging for players.
-###Adjustable level (difficulty)
+#### Adjustable level (difficulty)
 The user interface should include options for displaying difficulty levels. Provide players with the opportunity to select the level that is appropriate for their abilities.
-###Seamless transition
+#### Seamless transition
 In order to enjoy the flow of the game, the transition must be smooth
 you can make a week by week plan, and then show your progress accordingly.
 
