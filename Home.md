@@ -114,4 +114,5 @@ There will be an increase in difficulty as the game progresses in terms of frequ
 When a player hits a cupcake, they receive visual and auditory feedback, including sound and animation. As a result, players are able to react instantly to their actions, increasing the level of immersion.
 
 ## UI
-[(https://xd.adobe.com/view/1b8078ab-b82b-40f2-acbc-9d5dbff0b18d-4ed3/)](https://xd.adobe.com/view/1b8078ab-b82b-40f2-acbc-9d5dbff0b18d-4ed3/)
+
+https://xd.adobe.com/view/1b8078ab-b82b-40f2-acbc-9d5dbff0b18d-4ed3/
