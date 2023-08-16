@@ -128,4 +128,4 @@ The user interface should include options for displaying difficulty levels. Prov
 In order to enjoy the flow of the game, the transition must be smooth
 you can make a week by week plan, and then show your progress accordingly.
 
-https://xd.adobe.com/view/1b8078ab-b82b-40f2-acbc-9d5dbff0b18d-4ed3/
+https://xd.adobe.com/view/afa65e98-7a7d-43ea-bde4-4f2839c0ee14-faf5/
