@@ -116,6 +116,7 @@ There will be an increase in difficulty as the game progresses in terms of frequ
 When a player hits a cupcake, they receive visual and auditory feedback, including sound and animation. As a result, players are able to react instantly to their actions, increasing the level of immersion.
 
 ## UI
+https://xd.adobe.com/view/afa65e98-7a7d-43ea-bde4-4f2839c0ee14-faf5/
 #### Simple and straightforward
 The audience will be able to understand the game's information and operation intuitively, without spending time trying to understand it. The players are immersed in this game without interruption.
 #### Appearance
@@ -130,4 +131,3 @@ The user interface should include options for displaying difficulty levels. Prov
 In order to enjoy the flow of the game, the transition must be smooth
 you can make a week by week plan, and then show your progress accordingly.
 
-https://xd.adobe.com/view/afa65e98-7a7d-43ea-bde4-4f2839c0ee14-faf5/
