@@ -108,7 +108,7 @@ The game screen has multiple holes through which cupcakes pop out randomly. Cupc
 It is essential for players to have quick reflexes and precise timing in order to hit cupcakes. As soon as the cupcake appears, the player must hit it before it disappears.
 #### Scoring system: 
 A scoring system is used to evaluate the performance of the players. As the points are added for each game, they are displayed on the gauge and bonus points may be awarded if certain conditions are met. Players are able to view their best score as well as their score history.
-#### user setting:
+#### User setting:
 Game difficulty levels can be selected by the user. Ensure that players can choose a level that is appropriate to their skill level. In addition, the volume of sounds and brightness can be adjusted. The player has the option of choosing either Japanese or English as the language.
 #### Increasing difficulty:
 There will be an increase in difficulty as the game progresses in terms of frequency, speed, and timing of cupcakes. By doing so, the player will gradually be able to challenge themselves, and there will be elements that will keep the player entertained throughout the process.
