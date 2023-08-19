@@ -108,6 +108,8 @@ The game screen has multiple holes through which cupcakes pop out randomly. Cupc
 It is essential for players to have quick reflexes and precise timing in order to hit cupcakes. As soon as the cupcake appears, the player must hit it before it disappears.
 #### Scoring system: 
 The performance of the players is evaluated by a scoring system. The points are added for each whac-a-cupcakes, and bonus points may be awarded if certain conditions are met.
+#### user setting:
+Game difficulty levels can be selected by the user. Ensure that players can choose a level that is appropriate to their skill level. Additionally, the volume of sounds and music can be adjusted.
 #### Increasing difficulty:
 There will be an increase in difficulty as the game progresses in terms of frequency, speed, and timing of cupcakes. By doing so, the player will gradually be able to challenge themselves, and there will be elements that will keep the player entertained throughout the process.
 #### Real-time feedback: 
