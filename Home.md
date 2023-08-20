@@ -1,5 +1,5 @@
 # Welcome to the Whac-a-cupcakes wiki!
-![start](https://github.com/naomuhibu/Whac-a-cupcakes/issues/1)
+![start](https://github.com/naomuhibu/Whac-a-cupcakes/issues/1#issue-1857969722)
 Naomi Murachi DSD2307 #270256822
 ## Executive Summary
 ### What does the application do?
