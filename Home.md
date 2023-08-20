@@ -1,4 +1,4 @@
-![](https://github.com/naomuhibu/Whac-a-cupcakes/issues/1#issue-1857969722)
+![start](https://github.com/naomuhibu/Whac-a-cupcakes/issues/1#issue-1857969722)
 # Welcome to the Whac-a-cupcakes wiki!
 Naomi Murachi DSD2307 #270256822
 ## Executive Summary
