@@ -1,5 +1,6 @@
 # Welcome to the Whac-a-cupcakes wiki!
 ![Start](https://github.com/naomuhibu/Whac-a-cupcakes/issues/1#issue-1857969722)
+
 Naomi Murachi DSD2307 #270256822
 ## Executive Summary
 ### What does the application do?
@@ -15,6 +16,8 @@ It was inspired by a childhood experience in an arcade. Whack-a-mole is not a ga
 Simply hit the cupcakes with a lollypop. In the beginning, the cupcakes appear slowly, but as the score increases, the cupcakes appear faster.
 
 ### Does it look at difficult subjects? 
+![Whac-a- Cupcakes](https://github.com/naomuhibu/Whac-a-cupcakes/assets/111681760/544531a5-34d5-48ed-b2c9-6cda1ac2d060)
+
 The characters change and appear faster as the audience progresses, so that the game does not become monotonous.
 
 ### What’s good about it? 
