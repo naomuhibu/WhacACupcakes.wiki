@@ -1,5 +1,5 @@
 # Welcome to the Whac-a-cupcakes wiki!
-![](https://www.canva.com/design/DAFsDP1FXiM/view)
+![start](https://www.canva.com/design/DAFsDP1FXiM/view)
 Naomi Murachi DSD2307 #270256822
 ## Executive Summary
 ### What does the application do?
