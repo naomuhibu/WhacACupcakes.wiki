@@ -1,5 +1,5 @@
 # Welcome to the Whac-a-cupcakes wiki!
-![Whac-a- Cupcakes](https://github.com/naomuhibu/Whac-a-cupcakes/assets/111681760/544531a5-34d5-48ed-b2c9-6cda1ac2d060)<img src="画像URL" width = "220px" height = "420px">
+![Whac-a- Cupcakes](https://github.com/naomuhibu/Whac-a-cupcakes/assets/111681760/544531a5-34d5-48ed-b2c9-6cda1ac2d060)<img src="https://github.com/naomuhibu/Whac-a-cupcakes/assets/111681760/544531a5-34d5-48ed-b2c9-6cda1ac2d060" width = "220px" height = "420px">
 
 Naomi Murachi DSD2307 #270256822
 ## Executive Summary
