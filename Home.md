@@ -88,8 +88,9 @@ $2000
 
 #### Software Supported
 Unity,
+Visual Studio,
 Blender,
-Visual Studio
+Canva
 
 #### Target Audience
 ##### Mobile phone user who has break
