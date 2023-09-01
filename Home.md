@@ -72,26 +72,26 @@ RAM:2GB
 CPU: Octa-core
 GPU: IMG8322,IMG PowerVR GE8320
 
-#### Primary Programming Language: 
+#### Primary Programming Language
 C#
 #### Team Size: 
 4 (game programmer, game artist, game design, QA tester) 
  
-#### Project Methodology: 
+#### Project Methodology
 Kanban
 
-#### Framework: 
+#### Framework
 Unity
 
-#### Budget: 
+#### Budget
 $2000
 
-#### Software Supported:
-Unity
-Blender
+#### Software Supported
+Unity,
+Blender,
 Visual Studio
 
-#### Target Audience:
+#### Target Audience
 ##### Mobile phone user who has break
 People who enjoy mobile phone games casually and who are studying or working are the target audience. This is a casual game that can be enjoyed between breaks.
 ##### Language skills in English or Japanese
@@ -106,13 +106,13 @@ The game is simple and easy to play. Mobile phone and game literacy are not requ
 ### Core Functionality / Mechanisms
 #### Appearance and disappearance of cupcakes: 
 The game screen has multiple holes through which cupcakes pop out randomly. Cupcakes appear regularly, and when a certain amount of time passes, the player hits, or other conditions are met, the cupcakes disappear into the hole.
-#### Reaction Speed: 
+#### Reaction Speed
 It is essential for players to have quick reflexes and precise timing in order to hit cupcakes. As soon as the cupcake appears, the player must hit it before it disappears.
-#### Scoring system: 
+#### Scoring system
 A scoring system is used to evaluate the performance of the players. As the points are added for each game, they are displayed on the gauge and bonus points may be awarded if certain conditions are met. Players are able to view their best score as well as their score history.
-#### User setting:
+#### User setting
 Game difficulty levels can be selected by the user. Ensure that players can choose a level that is appropriate to their skill level. In addition, the volume of sounds and brightness can be adjusted. The player has the option of choosing either Japanese or English as the language.
-#### Increasing difficulty:
+#### Increasing difficulty
 There will be an increase in difficulty as the game progresses in terms of frequency, speed, and timing of cupcakes. By doing so, the player will gradually be able to challenge themselves, and there will be elements that will keep the player entertained throughout the process.
 #### Real-time feedback: 
 When a player hits a cupcake, they receive visual and auditory feedback, including sound and animation. As a result, players are able to react instantly to their actions, increasing the level of immersion.
