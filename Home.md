@@ -56,11 +56,11 @@ Audiences can train reflexes
 
 ## Project Parameters
 ### Constraints
-#### Project duration: 
+#### Project duration
 21.8.2023 – 10.08.2023 ( 20 days ) Alpha due: 10.09.2023
 #### Game Engine: 
 Unity
-#### Target Platforms: 
+#### Target Platforms
 
 Require more than iOS 12 
 RAM: 2GB
@@ -104,7 +104,7 @@ The game is simple and easy to play. Mobile phone and game literacy are not requ
 ## Gameplay Overview
 
 ### Core Functionality / Mechanisms
-#### Appearance and disappearance of cupcakes: 
+#### Appearance and disappearance of cupcakes
 The game screen has multiple holes through which cupcakes pop out randomly. Cupcakes appear regularly, and when a certain amount of time passes, the player hits, or other conditions are met, the cupcakes disappear into the hole.
 #### Reaction Speed
 It is essential for players to have quick reflexes and precise timing in order to hit cupcakes. As soon as the cupcake appears, the player must hit it before it disappears.
