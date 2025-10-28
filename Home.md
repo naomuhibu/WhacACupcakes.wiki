@@ -134,6 +134,6 @@ The user interface should include options for displaying difficulty levels. Prov
 In order to enjoy the flow of the game, the transition must be smooth
 you can make a week by week plan, and then show your progress accordingly.
 
-<img width="1130" alt="Screenshot 2023-08-20 at 6 19 59 PM" src="https://github.com/naomuhibu/Whac-a-cupcakes/assets/111681760/d9ce0052-4657-4714-aacc-ae2ed5ff2637">
+<img width="1130" alt="Screenshot 2023-08-20 at 6 19 59 PM" src="https://naomuhibu5.wordpress.com/wp-content/uploads/2023/09/screenshot-2023-09-04-at-10.38.02-am.png">
 
 [What-a-cupcakesWireFrame](https://xd.adobe.com/view/afa65e98-7a7d-43ea-bde4-4f2839c0ee14-faf5/)
