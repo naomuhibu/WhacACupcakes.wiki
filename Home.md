@@ -1,5 +1,5 @@
 # Welcome to the Whac-a-cupcakes wiki!
-<img src="https://github.com/naomuhibu/Whac-a-cupcakes/assets/111681760/544531a5-34d5-48ed-b2c9-6cda1ac2d060" width = "220px" height = "420px">
+<img src="https://naomuhibu5.wordpress.com/wp-admin/upload.php?item=797" width = "220px" height = "420px">
 
 Naomi Murachi DSD2307 #270256822
 ## Executive Summary
